@@ -57,6 +57,7 @@ The consolidated manuscript has 20 sections, including:
   month        = dec,
   howpublished = {Кодемус. Рабочая редакция 1.7},
   url          = {https://codemus.ru/theory},
+  doi          = {10.5281/zenodo.25730154},
   note         = {PDF: https://codemus.ru/downloads/codemus-theory-1.7.pdf}
 }
 ```
@@ -65,7 +66,9 @@ A `CITATION.cff` file is included in this repository for GitHub's citation widge
 
 ## Status
 
-This is a working paper (edition 1.7), not a peer-reviewed publication and not a certification of any system. The authors welcome technical criticism, counterexamples, and replication attempts. A preprint DOI is planned; this README will be updated when it is assigned.
+This is a working paper (edition 1.7), not a peer-reviewed publication and not a certification of any system. The authors welcome technical criticism, counterexamples, and replication attempts.
+
+Preprint: Zenodo, DOI [10.5281/zenodo.25730154](https://doi.org/10.5281/zenodo.25730154) (this version); concept DOI [10.5281/zenodo.25730153](https://doi.org/10.5281/zenodo.25730153).
 
 ## Contact
 

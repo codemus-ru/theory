@@ -12,6 +12,7 @@ authors:
 version: "1.7"
 date-released: "2026-12-27"
 url: "https://codemus.ru/theory"
+doi: "10.5281/zenodo.25730154"
 repository-code: "https://codemus.ru/theory/manuscript"
 abstract: >-
   Теория допуска автономных систем ИИ к процессам: четыре проверяемых условия
