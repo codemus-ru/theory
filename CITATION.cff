@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: report
+title: "Теория управляемой автономии ИИ: контур, надзор и критерий управляемости"
+authors:
+  - family-names: Lebedkov
+    given-names: Konstantin Vyacheslavovich
+  - family-names: Lebedykova
+    given-names: Elena Dmitrievna
+  - family-names: Lebedkov
+    given-names: Roman Konstantinovich
+version: "1.7"
+date-released: "2026-12-27"
+url: "https://codemus.ru/theory"
+repository-code: "https://codemus.ru/theory/manuscript"
+abstract: >-
+  Теория допуска автономных систем ИИ к процессам: четыре проверяемых условия
+  (внешняя заданность контура, инвариантность, независимая наблюдаемость,
+  конечная отзывчивость), ворота G = C·I·O·T, индекс U = A·G и границы
+  притязаний. Рабочая редакция 1.7 от 27 декабря 2026.
+keywords:
+  - managed autonomy
+  - AI agents
+  - AI admission
+  - independent supervision
+  - revocability
+  - управляемая автономия
